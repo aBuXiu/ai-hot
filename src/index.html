@@ -1,0 +1,56 @@
+<!-- src/index.html -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Hot：AI热点雷达</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>AI-Hot：AI热点雷达</h1>
+        <p class="subtitle">基于红狐数据API的AI热点聚合平台</p>
+    </header>
+    
+    <main>
+        <section class="summary">
+            <h2>每日摘要</h2>
+            <div id="summary-content">加载中...</div>
+        </section>
+        
+        <section class="top-picks">
+            <h2>Agent精选推荐</h2>
+            <div id="picks-grid" class="picks-grid">
+                加载中...
+            </div>
+        </section>
+        
+        <section class="platforms">
+            <h2>平台数据面板</h2>
+            <div class="platform-tabs">
+                <button class="tab-btn active" data-platform="douyin">抖音</button>
+                <button class="tab-btn" data-platform="xiaohongshu">小红书</button>
+                <button class="tab-btn" data-platform="wechat">公众号</button>
+            </div>
+            <div id="platform-content" class="platform-content">
+                加载中...
+            </div>
+        </section>
+        
+        <section class="api-query">
+            <h2>在线查询</h2>
+            <div id="query-cards" class="query-cards">
+                <!-- 查询卡片将通过JavaScript动态生成 -->
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>数据来源：<a href="https://redfox.hk" target="_blank">红狐数据</a></p>
+        <p>技术架构参考：<a href="https://juejin.cn/post/7649329229150650378" target="_blank">掘金文章</a></p>
+    </footer>
+    
+    <script src="app.js"></script>
+</body>
+</html>
